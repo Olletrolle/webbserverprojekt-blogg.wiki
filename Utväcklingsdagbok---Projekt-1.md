@@ -17,3 +17,11 @@ Jag hade problem med att kryptera lösenordet och att lägga till användare.
 Då ska jag fixa krypterinegn för lösenorden och göra klart inlogg till profilsidan
 
 ***
+
+28-02-2019
+# Gjort idag:
+Jag försökte göra klart inloggningen till personlig sida/ profil
+# problem:
+Inget id från databasen tas in när jag försöker göra unika sidor för varje användare. Dessutom inloggningen tar inte användaren till sin profil sida utan till create_user undersidan.
+# Nästa gång:
+Hitta problemen som gör förstör inloggningen, exempelvis skriva om hela POST
