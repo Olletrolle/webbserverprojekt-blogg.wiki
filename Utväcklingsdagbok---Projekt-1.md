@@ -13,8 +13,10 @@ Nästa gång ska jag färdigställa loginsystemet och titta på databasen igen.
 21-02-2019
 Gjort idag:
 Jag har färdigställt funktionen för att lägga till användare i databasen och att kunna logga in på ens profil sida.
+
 Problem:
 Jag hade problem med att kryptera lösenordet och att lägga till användare.
+
 Nästa gång:
 Då ska jag fixa krypterinegn för lösenorden och göra klart inlogg till profilsidan
 
@@ -23,8 +25,10 @@ Då ska jag fixa krypterinegn för lösenorden och göra klart inlogg till profi
 28-02-2019
 Gjort idag:
 Jag försökte göra klart inloggningen till personlig sida/ profil
+
 Problem:
 Inget id från databasen tas in när jag försöker göra unika sidor för varje användare. Dessutom inloggningen tar inte användaren till sin profil sida utan till create_user undersidan.
+
 Nästa gång:
 Hitta problemen som gör förstör inloggningen, exempelvis skriva om hela POST
 
@@ -33,7 +37,9 @@ Hitta problemen som gör förstör inloggningen, exempelvis skriva om hela POST
 07-03-2019
 Gjort idag:
 Löst innlogningsproblemet och gjorde den säkrare, då den inte krypterade lösenordet riktigt fören nu. Fixade så att varje användare har sin egen profil genom sessions, har gjort att man kan byta namn och nickname på sin profil.
+
 Problem:
 Hade lite syntax fel som löstes relativt snabbt och hittade felet med min kryptering som krävdes att jag fick tänka om lite grann.
+
 Nästa gång:
 Göra färdigt så långt jag kan, börja med att lägga till inlägg.
