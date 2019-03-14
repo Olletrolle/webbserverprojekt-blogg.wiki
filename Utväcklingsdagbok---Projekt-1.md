@@ -43,3 +43,15 @@ Hade lite syntax fel som löstes relativt snabbt och hittade felet med min krypt
 
 Nästa gång:
 Göra färdigt så långt jag kan, börja med att lägga till inlägg.
+
+***
+
+14-03-2019
+Gjort idag:
+Börjat på att göra inläggs funktionen och även färdigställt de unika länkarna för varje profil.
+
+Problem:
+Det var svårt att förstå varför jag fick "not null constraint failed" men löste det genom att ta bort not null boxen i databasen. Jag hade även problem med att skicka in inläggen in i databasen.
+
+Nästa gång: 
+Ska jag försöka gjöra färdigt de sista funktionerna på sidan.
